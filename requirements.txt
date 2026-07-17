@@ -1,0 +1,6 @@
+nest_asyncio
+telethon
+python-dotenv
+groq
+psycopg2-binary
+aiohttp
